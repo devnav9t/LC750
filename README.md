@@ -25,7 +25,7 @@
 ## Features
 
 ### Problems view
-- **Free / Paid lists** – ~3,400 problems; the paid ones live in their own list (the `Paid` column of the CSV is read-only data).
+- **Free / Paid lists** – ~3,200 programming problems (SQL / Database, Pandas and Shell problems are not included); the paid ones live in their own list (the `Paid` column of the CSV is read-only data).
 - **LC750 plan** – one click shows the curated 750 in plan order; filter by **wave** or **pattern family**.
 - **Rich filters** – full-text search (title, notes, topics, companies), difficulty, done / revisit / notes status, completion date range (with *Today / 7d / 30d / 90d* shortcuts), acceptance rate, company count and topic count.
 - **Topic & company pickers** – tri-state selection (*include → exclude → clear*) with **match any / match all** modes.
@@ -37,7 +37,7 @@
 - **Practice sets** – LC350, LC250, LC150 and LC75 buttons sit beside LC750 (see [Practice sets](#practice-sets)).
 
 ### Tests view (interview simulations)
-- **515 timed tests** from [`LC_Interview_Tests_515.json`](LC_Interview_Tests_515.json), each a set of questions with a per-question time limit (Easy 20 · Medium 35 · Hard 50 min).
+- **452 timed tests** from [`LC_Interview_Tests_452.json`](LC_Interview_Tests_452.json), each 1 Easy + 2 Medium + 1 Hard programming question with a per-question time limit (Easy 20 · Medium 35 · Hard 50 min).
 - **Start test** unlocks its questions. **Start** on a question opens it on LeetCode and starts its countdown; every other question stays locked until that one is **marked done** or its **time runs out**.
 - **Mark done** only becomes available **5 minutes** after starting a question. This is enforced by the server.
 - A question that runs past its limit is recorded as **timed out**, even if the browser was closed meanwhile.
@@ -268,7 +268,7 @@ LC750/
 ├── server.js                                  # HTTP server + CSV read/write layer
 ├── unique_questions.csv                       # All problems & your progress
 ├── Question_Bank_750_Ordered_5_Waves.csv      # LC750 plan (read-only ordering)
-├── LC_Interview_Tests_515.json                # Interview tests + recorded attempts
+├── LC_Interview_Tests_452.json                # Interview tests + recorded attempts
 ├── Problem_Sets.json                          # LC350 / LC250 / LC150 / LC75 (read-only)
 ├── scripts/build_sets.js                      # Regenerates Problem_Sets.json
 ├── scripts/build_icons.js                     # Regenerates the PWA icons

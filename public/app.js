@@ -790,7 +790,7 @@ async function testAct(body) {
 function renderTests() {
   const el = $('#view-tests');
   if (!T.data) { el.innerHTML = '<div class="empty">Loading tests…</div>'; return; }
-  if (!T.data.tests.length) { el.innerHTML = '<div class="empty">No interview tests found. Check that LC_Interview_Tests_515.json exists next to server.js.</div>'; return; }
+  if (!T.data.tests.length) { el.innerHTML = '<div class="empty">No interview tests found. Check that LC_Interview_Tests_452.json exists next to server.js.</div>'; return; }
   if (T.id && T.data.tests.some(t => t.test_id === T.id)) renderTestDetail(); else { T.id = null; renderTestList(); }
 }
 
